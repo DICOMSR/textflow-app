@@ -1,0 +1,7 @@
+{
+  "buildCommand": "expo export --platform web",
+  "outputDirectory": "dist",
+  "env": {
+    "EXPO_PUBLIC_CLAUDE_API_KEY": "@expo_public_claude_api_key"
+  }
+}
